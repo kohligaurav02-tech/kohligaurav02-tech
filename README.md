@@ -1,29 +1,57 @@
 # Hi, I'm Gaurav 👋
 
-## Data Analyst
+## 📊 Aspiring Data Analyst
 
-I am passionate about Data Analytics.
+I enjoy transforming raw data into meaningful insights through dashboards, reports, and data visualization. I am passionate about solving business problems using Power BI, SQL, Excel, and Python.
 
-### Skills
-- Power BI
-- SQL
-- Excel
-- Python
+---
 
-### Projects
-- mobile Sales Dashboard (Power BI)
+## 💻 Skills
 
+- 📊 Power BI
+- 🗄️ SQL
+- 📈 Microsoft Excel
+- 🐍 Python
+- 📋 Power Query
+- 📉 DAX
+- 🧹 Data Cleaning
+- 📊 Data Visualization
 
-### Connect with me
-- LinkedIn:https://www.linkedin.com/in/gaurav-kohli-093892196?utm_source=share_via&utm_content=profile&utm_medium=member_android
-- Email: kholigaurav02@gmail.com 
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Project
+
+### 📱 Mobile Sales Dashboard (Power BI)
+
+**Key Highlights**
+- Interactive Dashboard
+- KPI Tracking
+- Sales & Revenue Analysis
+- Customer Insights
+- Dynamic Filters & Slicers
+- DAX Measures
+- Power Query Data Cleaning
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced Power BI
+- SQL Optimization
+- Python for Data Analysis
+- Statistics for Data Analytics
+
+---
+
+## 🎯 Career Objective
+
+Seeking an opportunity as a **Data Analyst** where I can apply my analytical skills, build impactful dashboards, and contribute to data-driven business decisions.
+
+---
+
+## 📫 Connect with Me
+
+- 💼 LinkedIn: https://www.linkedin.com/in/gaurav-kohli-093892196
+- 📧 Email: kholigaurav02@gmail.com
+
+⭐ Thank you for visiting my GitHub profile!
