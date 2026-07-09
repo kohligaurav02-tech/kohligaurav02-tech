@@ -1,9 +1,24 @@
-## Hi there 👋
+# Hi, I'm Gaurav 👋
 
-<!--
-**kohligaurav02-tech/kohligaurav02-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Data Analyst
 
-Here are some ideas to get you started:
+I am passionate about Data Analytics and Business Intelligence.
+
+### Skills
+- Power BI
+- SQL
+- Excel
+- Python
+
+### Projects
+- Sales Dashboard (Power BI)
+- HR Analytics Dashboard
+- SQL Data Analysis
+- Excel Dashboard
+
+### Connect with me
+- LinkedIn: https://www.linkedin.com/in/your-linkedin
+- Email: youremail@gmail.com
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
