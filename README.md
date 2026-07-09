@@ -11,10 +11,8 @@ I am passionate about Data Analytics and Business Intelligence.
 - Python
 
 ### Projects
-- Sales Dashboard (Power BI)
-- HR Analytics Dashboard
-- SQL Data Analysis
-- Excel Dashboard
+- mobile Sales Dashboard (Power BI)
+
 
 ### Connect with me
 - LinkedIn:https://www.linkedin.com/in/gaurav-kohli-093892196?utm_source=share_via&utm_content=profile&utm_medium=member_android
