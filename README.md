@@ -17,8 +17,8 @@ I am passionate about Data Analytics and Business Intelligence.
 - Excel Dashboard
 
 ### Connect with me
-- LinkedIn: https://www.linkedin.com/in/your-linkedin
-- Email: youremail@gmail.com
+- LinkedIn:https://www.linkedin.com/in/gaurav-kohli-093892196?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- Email: kholigaurav02@gmail.com 
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
