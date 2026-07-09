@@ -2,7 +2,7 @@
 
 ## Data Analyst
 
-I am passionate about Data Analytics and Business Intelligence.
+I am passionate about Data Analytics.
 
 ### Skills
 - Power BI
